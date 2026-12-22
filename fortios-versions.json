@@ -1,0 +1,940 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-22T18:51:52Z",
+  "fortios": {
+    "recommended": {
+      "source": "https://community.fortinet.com/fortigate-3/recommended-release-for-fortios-116639",
+      "asOf": "2026-10",
+      "models": [
+        {
+          "model": "FortiGate-1000D",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1000F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1001F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-100E",
+          "segment": "Mid Range",
+          "version": "7.2.14",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-100F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-101E",
+          "segment": "Mid Range",
+          "version": "7.2.14",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-101F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1100E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1101E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1200D",
+          "segment": "High End",
+          "version": "7.0.19",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-120G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-121G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-140E",
+          "segment": "Mid Range",
+          "version": "7.4.13",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1500D",
+          "segment": "High End",
+          "version": "7.2.14",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1500DT",
+          "segment": "High End",
+          "version": "7.2.14",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1800F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-1801F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-2000E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-200E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-200F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-200G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-201E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-201F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-201G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-2200E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-2201E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-240D",
+          "segment": "Mid Range",
+          "version": "6.0.18",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-2500E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-2600F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-2601F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-280D",
+          "segment": "Mid Range",
+          "version": "6.0.18",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3000D",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3000F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3001F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-300E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-301E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-30E",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-30G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3100D",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-31G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3200D",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3200F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3201F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3300E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3301E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3400E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3401E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3500F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3501F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3600E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3601E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3700D",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3700F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3701F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3800D",
+          "segment": "High End",
+          "version": "7.0.19",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3960E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-3980E",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-400E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-400E-BYPASS",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-400F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-401E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-401F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-40F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-40F-3G4G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-4200F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-4201F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-4400F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-4401F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-4800F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-4801F",
+          "segment": "High End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-5001D",
+          "segment": "High End",
+          "version": "6.4.16",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-500E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-501E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-50E",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-50G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiGate-51E",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-51G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiGate-52E",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-6000F",
+          "segment": "Chassis Based FortiGate",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-600E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-600F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-601E",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-601F",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-60E",
+          "segment": "Low End",
+          "version": "7.4.13",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-60F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-61F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-7000E",
+          "segment": "Chassis Based FortiGate",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-7000F",
+          "segment": "Chassis Based FortiGate",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-700G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-701G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-70F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-70G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiGate-71F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-71G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiGate-800D",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-80E",
+          "segment": "Low End",
+          "version": "7.4.13",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-80F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-81E",
+          "segment": "Low End",
+          "version": "7.4.13",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-81F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-900D",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-900G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-901G",
+          "segment": "Mid Range",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-90E",
+          "segment": "Low End",
+          "version": "7.4.13",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-90G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-91G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-98D-POE",
+          "segment": "Low End",
+          "version": "6.0.18",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGate-VM64",
+          "segment": "Virtual Machines",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiGateRugged-35D",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiGateRugged-60F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGateRugged-60F-3G4G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGateRugged-70F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiGateRugged-70F-3G4G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-30E",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-30G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-40F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-40F-3G4G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-50E",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-50G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiWiFi-51E",
+          "segment": "Low End",
+          "version": "6.2.17",
+          "eoesPassed": true,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-51G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiWiFi-60E",
+          "segment": "Low End",
+          "version": "7.4.13",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-60F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-61F",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": false
+        },
+        {
+          "model": "FortiWiFi-70G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        },
+        {
+          "model": "FortiWiFi-71G",
+          "segment": "Low End",
+          "version": "7.6.8",
+          "eoesPassed": false,
+          "variants": true
+        }
+      ]
+    },
+    "branches": {
+      "source": "https://endoflife.date/fortios",
+      "items": [
+        {
+          "branch": "8.0",
+          "releaseDate": "2026-04-21",
+          "eoes": "2029-04-21",
+          "eos": "2030-10-21"
+        },
+        {
+          "branch": "7.6",
+          "releaseDate": "2024-07-25",
+          "eoes": "2028-07-25",
+          "eos": "2030-01-25"
+        },
+        {
+          "branch": "7.4",
+          "releaseDate": "2023-05-11",
+          "eoes": "2027-05-11",
+          "eos": "2028-11-11"
+        },
+        {
+          "branch": "7.2",
+          "releaseDate": "2022-03-31",
+          "eoes": "2025-03-31",
+          "eos": "2026-09-30"
+        },
+        {
+          "branch": "7.0",
+          "releaseDate": "2021-03-30",
+          "eoes": "2024-03-30",
+          "eos": "2025-09-30"
+        },
+        {
+          "branch": "6.4",
+          "releaseDate": "2020-03-31",
+          "eoes": "2023-03-31",
+          "eos": "2024-09-30"
+        },
+        {
+          "branch": "6.2",
+          "releaseDate": "2019-03-28",
+          "eoes": "2022-03-28",
+          "eos": "2023-09-28"
+        },
+        {
+          "branch": "6.0",
+          "releaseDate": "2018-03-29",
+          "eoes": "2021-03-29",
+          "eos": "2022-09-29"
+        }
+      ]
+    }
+  }
+}
